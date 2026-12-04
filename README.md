@@ -7,7 +7,7 @@ GrowthSphere Digital is a practical digital marketing portfolio project created 
 The project combines a deployed digital marketing agency website with practical research, optimization strategies, competitor benchmarking, content drafts, keyword analysis, performance testing, and supporting documentation.
 
 **Live Website:**
-[https://sparkling-hall-64c0.karanmadav123.workers.dev/](https://sparkling-hall-64c0.karanmadav123.workers.dev/)
+https://sparkling-hall-64c0.karanmadav123.workers.dev/
 
 **GitHub Repository:**
 [https://github.com/karanmadav/GrowthSphere-Digital-Marketing-Portfolio](https://github.com/karanmadav/GrowthSphere-Digital-Marketing-Portfolio)
