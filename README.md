@@ -49,7 +49,7 @@ Created a professional digital marketing agency website for GrowthSphere Digital
 - Organization and WebSite structured data.
 
 **Live Website:**
-[https://sparkling-hall-64c0.karanmadav123.workers.dev/](https://sparkling-hall-64c0.karanmadav123.workers.dev/)
+https://sparkling-hall-64c0.karanmadav123.workers.dev/
 
 # 2. Technical SEO & Schema Markup
 
@@ -570,7 +570,7 @@ Screenshots and supporting files were collected to document project activities.
 # 17. Project Links
 
 **Live Website:**
-[https://sparkling-hall-64c0.karanmadav123.workers.dev/](https://sparkling-hall-64c0.karanmadav123.workers.dev/)
+https://sparkling-hall-64c0.karanmadav123.workers.dev/
 
 **GitHub Repository:**
 [https://github.com/karanmadav/GrowthSphere-Digital-Marketing-Portfolio](https://github.com/karanmadav/GrowthSphere-Digital-Marketing-Portfolio)
