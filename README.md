@@ -1,11 +1,10 @@
-
-# GrowthSphere Digital – Digital Marketing, SEO & AI Search Optimization Portfolio
+# GrowthSphere Digital – End-to-End Digital Marketing Portfolio
 
 ## Project Overview
 
-GrowthSphere Digital is a self-initiated practical digital marketing portfolio project created by Karan Madav to demonstrate skills in website development, Search Engine Optimization (SEO), keyword research, competitor analysis, content strategy, AI search optimization, social media planning, website performance evaluation, and data analytics.
+GrowthSphere Digital is a self-initiated practical digital marketing portfolio created by **Karan Madav** to demonstrate end-to-end digital marketing knowledge through website development, SEO, content marketing, social media management, paid advertising, email marketing, competitor research, AI-assisted marketing and event planning.
 
-The project combines a deployed digital marketing website with practical research, optimization strategies, competitor benchmarking, content development, keyword analysis, performance testing, AI search discovery experiments, and supporting documentation.
+This portfolio includes practical projects, research activities, campaign setup exercises, content drafts, marketing strategies, website optimization, analytics exploration and supporting project evidence.
 
 **Live Website:** https://sparkling-hall-64c0.karanmadav123.workers.dev/
 
@@ -17,675 +16,403 @@ The project combines a deployed digital marketing website with practical researc
 
 ## Project Objectives
 
-- Develop and deploy a professional digital marketing website.
-- Apply technical SEO and structured data concepts.
-- Conduct keyword research and search intent analysis.
-- Analyse competitor websites and digital marketing strategies.
-- Identify keyword and content gap opportunities.
-- Evaluate website performance using PageSpeed Insights.
-- Explore Google Search Console and Google Analytics 4 for website measurement.
-- Create SEO and content marketing strategies.
-- Explore GEO, AEO, and LLMO optimization approaches.
-- Develop an E-E-A-T strategy.
-- Prepare social media content calendars and content drafts.
-- Use keyword research data to create an analysis dashboard.
-- Implement and validate structured data.
-- Prepare website resources for search engine and AI crawler discovery.
-- Test website discovery through ChatGPT Search and Perplexity.
-- Document practical work with screenshots, reports, and validation evidence.
+- Build and manage a professional digital marketing brand website.
+- Understand and apply SEO and keyword research.
+- Plan social media marketing activities.
+- Research competitors and advertising strategies.
+- Prepare Google Ads and Meta Ads campaigns.
+- Create email marketing campaigns using Brevo.
+- Develop SEO-friendly content and marketing copy.
+- Explore AI-assisted marketing and creative development.
+- Plan online events and promotional activities.
+- Understand website analytics and performance measurement.
+- Document practical work through reports, screenshots and evidence.
 
 ---
 
-## 1. Website Development
+# Part 1: Website Development, SEO & AI Search Optimization
 
-**Status: Developed & Deployed**
+**Status: Website Developed and Deployed | SEO Research and Selected Implementations Completed**
 
-Created a professional digital marketing website for GrowthSphere Digital.
+Created and deployed a digital marketing website for GrowthSphere Digital using HTML, CSS and JavaScript.
 
-### Key Activities
+### 1. Website Development
 
-- Website structure and page development.
-- Responsive layout and visual design.
-- Semantic HTML structure.
-- SEO-friendly headings and page content.
-- Meta title and description optimization.
-- Image alt text.
-- Internal linking considerations.
-- Basic technical SEO implementation.
-- Organization, WebSite, WebPage, Person, and FAQPage structured data.
-- Website deployment using Cloudflare Workers with Static Assets.
+- Developed website pages and content structure.
+- Created a responsive website layout.
+- Used semantic HTML and SEO-friendly headings.
+- Added meta titles, descriptions and image alt text.
+- Worked on website navigation and internal linking.
+- Deployed the website using Cloudflare Workers.
 
-**Live Website:** https://sparkling-hall-64c0.karanmadav123.workers.dev/
+### 2. Technical SEO & Schema Markup
 
----
+Implemented and validated selected structured data:
 
-## 2. Technical SEO & Schema Markup
+- Organization
+- WebSite
+- WebPage
+- Person
+- FAQPage
 
-**Status: Implemented & Validated**
-
-Implemented structured data and technical SEO foundations for the GrowthSphere Digital website.
-
-### Schema Implementation
-
-| Schema Type | Purpose | Status |
-|---|---|---|
-| Organization | Identify GrowthSphere Digital | Implemented & Validated |
-| WebSite | Describe the website entity | Implemented & Validated |
-| WebPage | Describe the main website page | Implemented & Validated |
-| Person | Identify the founder and author | Implemented & Validated |
-| FAQPage | Structure FAQ question-answer content | Implemented & Validated |
-
-### Testing & Validation
-
-- Tested structured data using Google's Rich Results Test.
-- Checked structured data using Schema.org Validator.
-- Reviewed schema relationships and entity references.
-- Validated the structured data graph.
-- Collected screenshots of validation results.
+Validation was performed using Google Rich Results Test and Schema.org Validator.
 
 **Validation Evidence:** Schema.org Validator reported 0 errors and 0 warnings in the reviewed result.
 
-### Technical SEO Files
+### 3. Technical SEO Resources
 
-Created and deployed the following supporting files:
+Created and deployed:
 
-| File | Purpose | Status |
-|---|---|---|
-| robots.txt | Define crawler access preferences | Live |
-| sitemap.xml | Provide website URL discovery information | Live |
-| llms.txt | Present structured information about the website for AI systems | Live |
+- robots.txt
+- sitemap.xml
+- llms.txt
 
-**Live Resources:**
+Configured crawler preferences for selected search and AI-related crawlers. These directives do not guarantee crawling or indexing.
 
-- robots.txt: https://sparkling-hall-64c0.karanmadav123.workers.dev/robots.txt
-- sitemap.xml: https://sparkling-hall-64c0.karanmadav123.workers.dev/sitemap.xml
-- llms.txt: https://sparkling-hall-64c0.karanmadav123.workers.dev/llms.txt
+### 4. Keyword Research & SEO Strategy
 
-### Crawler Configuration
+Used Google Trends and SEMrush to:
 
-Configured crawler directives to:
+- Explore keyword opportunities.
+- Review search volumes and Keyword Difficulty.
+- Analyse search intent.
+- Classify keywords by marketing funnel stage.
+- Prepare keyword-to-page mapping.
+- Create a keyword analysis dashboard.
 
-- Allow general website crawling.
-- Allow OAI-SearchBot for ChatGPT Search discovery.
-- Allow PerplexityBot for Perplexity search discovery.
-- Disallow GPTBot.
-- Disallow Google-Extended.
+### 5. Website Measurement & Performance
 
-These are robots.txt preferences and do not guarantee crawling, indexing, or search visibility.
+Explored Google Search Console and Google Analytics 4 to understand website measurement and reporting.
 
----
+Used Google PageSpeed Insights to review mobile and desktop performance for selected competitor websites.
 
-## 3. SEO Keyword Research & Keyword Strategy
+No unverified website traffic, conversion or organic growth results are claimed.
 
-**Status: Research & Planning Completed**
+### 6. E-E-A-T, GEO, AEO & LLMO
 
-Conducted keyword research for the digital marketing industry using Google Trends and SEMrush.
+Prepared strategies covering:
 
-### Activities Performed
+- E-E-A-T: Experience, Expertise, Authoritativeness and Trustworthiness.
+- GEO: Generative Engine Optimization.
+- AEO: Answer Engine Optimization.
+- LLMO: Large Language Model Optimization.
 
-- Explored Google Trends data.
-- Identified rising search topics and related keyword opportunities.
-- Reviewed India-specific keyword search volumes.
-- Evaluated Keyword Difficulty (KD).
-- Identified search intent.
-- Classified keywords by marketing funnel stage.
-- Selected relevant keywords for website pages and future blog content.
-- Prepared keyword-to-page mapping.
-- Reviewed keyword density and content relevance.
+Also prepared FAQ documentation and implemented FAQPage structured data.
 
-### Keyword Research Tools
+### 7. Content Marketing & Blog Publishing
 
-- Google Trends
-- SEMrush
-
-### Search Intent Analysis
-
-Analysed four selected keywords using SEMrush India data.
-
-| Keyword | Search Volume | KD | Search Intent | Funnel Stage |
-|---|---:|---:|---|---|
-| digital marketing agency | 40,500 | 58% | Commercial 87%, Informational 13% | MOFU |
-| digital marketing agency near me | 12,100 | 23% | Transactional / Commercial | BOFU |
-| best digital marketing agency | 6,600 | 30% | Commercial | MOFU |
-| digital marketing agency in mumbai | 4,400 | 67% | Commercial | BOFU |
-
-Search volumes and keyword difficulty are based on the SEMrush India database at the time of research. Intent labels reflect the available SEMrush overview and keyword strategy data.
-
-### Keyword Analysis Dashboard
-
-Created a keyword analysis dashboard to organize and present keyword research findings.
-
-Evidence includes:
-
-- Keyword research data.
-- Search volume and difficulty metrics.
-- Search intent classification.
-- Keyword analysis dashboard screenshots.
-
----
-
-## 4. Google Search Console, Analytics & Website Performance
-
-**Status: Measurement Exploration and Performance Checks Performed**
-
-Worked with website measurement and performance tools to understand website visibility, technical performance, and analytics requirements.
-
-### Google Search Console (GSC)
-
-- Reviewed website search visibility and indexing-related information.
-- Explored Search Console reports and website performance information.
-- Reviewed indexing status.
-- Collected supporting screenshots as evidence.
-
-**Note:** Website indexing was not yet fully established during the review. No claim of complete indexing or organic search growth is made.
-
-### Google Analytics 4 (GA4)
-
-- Explored website analytics and measurement requirements.
-- Reviewed the role of GA4 in tracking website activity and user interactions.
-- Included analytics measurement as part of the website optimization workflow.
-
-**Note:** No live traffic, conversion, or user engagement results are claimed without verified GA4 reporting data.
-
-### Google PageSpeed Insights
-
-Performed mobile and desktop performance checks for competitor websites as part of the website benchmarking exercise.
-
-Additional performance checks were used to understand website speed, Core Web Vitals, accessibility, SEO, and best-practice indicators.
-
----
-
-## 5. E-E-A-T Strategy
-
-**Status: Strategy Draft Completed**
-
-Prepared an E-E-A-T strategy based on Google's Experience, Expertise, Authoritativeness, and Trustworthiness concepts.
-
-| E-E-A-T Element | GrowthSphere Strategy |
-|---|---|
-| Experience | Showcase completed projects and case studies |
-| Expertise | Publish informative SEO and digital marketing content |
-| Authoritativeness | Add author details, project evidence and relevant references |
-| Trustworthiness | Provide contact details, privacy information and accurate business details |
-
-### Practical Implementation Planning
-
-- Author profile creation.
-- About Us and Contact information.
-- Project and case study evidence.
-- Author expertise and credibility information.
-
----
-
-## 6. GEO – Generative Engine Optimization
-
-**Status: Strategy Draft Completed**
-
-Prepared a GEO strategy focused on improving the clarity, authority, and structure of website content for AI-powered search experiences.
-
-### Key Strategy
-
-- Create authoritative and informative content.
-- Include relevant facts and supporting sources.
-- Organize content using clear headings.
-- Improve content structure and discoverability.
-- Maintain consistent brand and entity information.
-
----
-
-## 7. AEO – Answer Engine Optimization
-
-**Status: Strategy Draft Completed**
-
-Prepared an AEO strategy focused on making website content easier for answer engines to understand.
-
-### Key Strategy
-
-- Use question-based headings.
-- Prepare clear and concise answers.
-- Organize frequently asked questions.
-- Develop FAQ content for relevant user queries.
-- Implement FAQPage structured data.
-
-### FAQ Documentation
-
-Prepared a separate Word document containing four frequently asked questions related to the website and its services.
-
-FAQ content and corresponding FAQPage structured data were implemented on the website.
-
----
-
-## 8. LLMO – Large Language Model Optimization
-
-**Status: Strategy Draft Completed & Supporting Resources Implemented**
-
-Prepared an LLMO strategy to help AI systems understand GrowthSphere Digital's brand and services.
-
-### Key Strategy
-
-- Maintain consistent brand information.
-- Use clear service descriptions.
-- Maintain consistent business and entity details.
-- Structure website information clearly.
-- Provide an llms.txt resource.
-- Maintain clear website and founder information.
-
----
-
-## 9. Combined SEO Strategy
-
-**Status: Planning Completed**
-
-Prepared an integrated optimization approach combining traditional SEO with AI search optimization.
-
-### Focus Areas
-
-- Structured website content.
-- Internal linking.
-- Relevant schema markup.
-- Clear brand and service information.
-- Content discoverability.
-- Technical SEO foundations.
-- AI search discoverability.
-
----
-
-## 10. Content Marketing & Blog Development
-
-**Status: Initial Content Published**
-
-Created and published an SEO-focused blog for GrowthSphere Digital.
-
-### Published Article
+Created and published:
 
 **7 Practical Digital Marketing Strategies for Small Businesses**
 
-Read the article on Medium:
-
+Medium Article:  
 https://medium.com/@karanmadav123/7-practical-digital-marketing-strategies-for-small-businesses-c71d8956f57b
 
-### Activities Included
+### 8. Competitor Website & SEO Research
 
-- Blog topic selection.
-- SEO-friendly content preparation.
-- Heading structure.
-- Content formatting.
-- Tag selection.
-- Content optimization.
-- Practical digital marketing recommendations.
+Researched five digital marketing agencies:
 
-The blog was also considered during the content gap analysis to compare existing GrowthSphere content with competitor content opportunities.
+- Schbang
+- WATConsult
+- Kinnect
+- FoxyMoron
+- Social Beat
 
----
+Activities included website audits, PageSpeed benchmarking, preliminary keyword gap analysis, content gap analysis, social media observations and a final competitor analysis report.
 
-## 11. Social Media Content Calendar
+### 9. AI Search Discovery
 
-**Status: Calendar & Content Drafts Completed**
+Conducted initial brand discovery tests using ChatGPT Search and Perplexity.
 
-Created a 10-day social media content calendar for Instagram, LinkedIn, and Facebook.
-
-### The Calendar Includes
-
-- Publishing dates.
-- Platform selection.
-- Content topics.
-- Content formats.
-- Captions and hooks.
-- Planned publishing status.
-
-**Publishing Status:** Content was prepared as drafts and planned for publishing. The posts were not published.
+These tests demonstrated initial discovery, not guaranteed rankings, traffic or continuous visibility.
 
 ---
 
-## 12. Competitor Analysis & Market Research
+# Part 2: Practical Digital Marketing Projects
 
-**Status: Core Analysis & Final Report Completed**
+The following projects demonstrate practical work across major digital marketing activities.
 
-Conducted a practical competitor analysis of five digital marketing agencies operating in the Indian market.
+## Project 1 – Social Media Management
 
-### Competitors Selected
+**Status: Planning and Content Drafts Completed**
 
-| Competitor | Website | Primary Positioning |
-|---|---|---|
-| Schbang | https://www.schbang.com/ | Creative, Media & Technology |
-| WATConsult | https://www.watconsult.com/ | Digital Marketing & Consulting |
-| Kinnect | https://wearekinnect.com/ | Creative & Social Media Marketing |
-| FoxyMoron | https://www.foxymoron.in/ | Creative & Performance Marketing |
-| Social Beat | https://www.socialbeat.in/ | SEO & Performance Marketing |
+Created a social media management plan for GrowthSphere Digital.
 
-### 12.1 Competitor Selection
+### Work Completed
 
-**Status: Completed**
+- Identified target audiences and created three buyer personas.
+- Selected Instagram, Facebook and LinkedIn.
+- Defined six content pillars.
+- Prepared a 30-day content calendar.
+- Created 15 sample social media posts.
+- Prepared captions, hashtags, hooks and CTAs.
+- Developed creative guidelines.
+- Prepared engagement and community management templates.
+- Created a sample performance dashboard.
 
-Selected five competitors based on:
+**Note:** Content and performance figures are illustrative. Posts were not published, and no live account performance is claimed.
 
-- Industry relevance.
-- Service similarity.
-- Geographic relevance.
-- Online presence.
-- Benchmarking opportunities.
+## Project 2 – Competitor Ad Creative Research & Analysis
 
-Prepared competitor selection criteria and selection rationale.
+**Status: Research and Final Report Completed**
 
-### 12.2 Competitor Website Audit
+Researched competitor advertisements using Google Ads Transparency Center and Meta Ads Library.
 
-**Status: Audit Completed**
+### Work Completed
 
-Reviewed competitor website elements, including:
+- Reviewed selected digital marketing competitors.
+- Analysed available advertisement creatives.
+- Studied messaging, promotional angles and creative variations.
+- Researched a Bridgestone advertisement associated with Sharma Tyre Work.
+- Analysed TVS Radeon advertisement variations.
+- Documented competitor observations and findings.
 
-- Website navigation.
-- Homepage content and messaging.
-- Value proposition and calls to action.
-- Design and user experience.
-- Services and content structure.
-- Website performance.
+**Research Platforms:**
+- Google Ads Transparency Center
+- Meta Ads Library
 
-#### PageSpeed Insights – Performance Evidence
+**Note:** The research focused on publicly available creative information. Actual targeting and advertising performance were not available.
 
-Collected mobile and desktop performance data for Schbang and WATConsult.
+## Project 3 – Blog Writing & Content SEO
 
-**Schbang**
+**Status: Content Research and SEO Audits Completed**
 
-| Metric | Mobile | Desktop |
-|---|---:|---:|
-| Lighthouse Performance | 95 | 83 |
-| Accessibility | 96 | 93 |
-| Best Practices | 100 | 96 |
-| SEO | 100 | 100 |
-| Field LCP | 2.0s | 1.8s |
-| Field INP | 172ms | 84ms |
-| Field CLS | 0 | 0.01 |
-| Field Core Web Vitals | Passed | Passed |
+Worked on two blog topics:
 
-**WATConsult**
+1. How a Home Furnace Maintains Warmth in Your Home
+2. 7 Practical Digital Marketing Strategies for Small Businesses
 
-| Metric | Mobile | Desktop |
-|---|---:|---:|
-| Lighthouse Performance | 53 | 68 |
-| Accessibility | 75 | 75 |
-| Best Practices | 92 | 92 |
-| SEO | 85 | 85 |
-| Field LCP | 2.7s | 4.0s |
-| Field INP | N/A | N/A |
-| Field CLS | 0.01 | 0.12 |
-| Field Core Web Vitals | Failed | Failed |
+### Work Completed
 
-**Note:** Field Core Web Vitals and Lighthouse lab results are separate measurement types. INP marked N/A is not treated as zero.
+- Reviewed blog titles and content structure.
+- Analysed keywords and search intent.
+- Reviewed headings, readability and content relevance.
+- Checked SEO opportunities.
+- Suggested meta titles, descriptions and URL slugs.
+- Identified content improvement opportunities.
+- Reviewed technical accuracy and FAQ opportunities.
 
-### 12.3 Keyword Gap Analysis
+## Project 4 – Marketing Hook Research & Analysis
 
-**Status: Preliminary Analysis Completed**
+**Status: Research and Content Development Completed**
 
-Compared keyword opportunities across competitor domains using the available SEMrush functionality.
+Researched how brands use advertising hooks to attract audience attention.
 
-Activities included:
+### Work Completed
 
-- Reviewed competitor keyword opportunities.
-- Explored keyword overlap and potential gaps.
-- Identified relevant search terms.
-- Reviewed keyword search volumes where available.
+- Studied selected competitor advertising messages.
+- Identified target audiences and customer pain points.
+- Developed 10 marketing hooks for GrowthSphere Digital.
+- Created three sample advertising copies covering SEO, social media and digital marketing.
+- Prepared an A/B testing plan to compare different hooks.
 
-**Limitation:** Some advanced SEMrush Keyword Gap features required a paid subscription. The analysis was therefore limited to available free functionality and accessible data. It should not be considered an exhaustive keyword gap database.
+**Note:** The A/B testing plan was prepared for future use. No live experiment was conducted.
 
-### 12.4 Content Gap Analysis
+## Project 5 – Google Ads Search & Display Campaign Setup
 
-**Status: Preliminary Analysis Completed**
+**Status: Campaign Setup Exploration and Ad Copy Preparation Completed**
 
-Compared GrowthSphere Digital's existing blog content with competitor content themes and identified potential content opportunities.
+Explored Google Ads campaign creation for lead generation.
 
-**Existing GrowthSphere Content**
+### Search Campaign
 
-- 7 Practical Digital Marketing Strategies for Small Businesses
+- Selected Lead Generation objective.
+- Explored Search campaign setup.
+- Researched relevant digital marketing keywords.
+- Prepared headlines and descriptions.
+- Explored location, bidding and budget settings.
+- Reviewed Search ad previews.
 
-**Competitor Content Themes Reviewed**
+### Display Campaign
 
-- GEO and AEO.
-- AI and SEO content.
-- AI search visibility.
-- Digital commerce.
-- Regional language internet usage.
-- Voice technology.
+- Explored Display campaign setup.
+- Selected audience segments related to business and entrepreneurship.
+- Prepared headlines and descriptions.
+- Reviewed creative asset requirements.
 
-**Identified Content Opportunities**
+**Proposed Budget:** ₹100 per day.
 
-| Content Opportunity | Priority |
-|---|---|
-| GEO & AEO | High |
-| AI in Digital Marketing | High |
-| SEO with AI | High |
-| Digital Commerce Trends | Medium |
-| Regional Language Marketing | Medium |
-| Voice Search Marketing | Medium |
-| Social Media Marketing Strategy | High |
-| Email Marketing for Small Businesses | Medium |
-| Influencer Marketing | Medium |
+**Note:** Campaigns were not published. Display creative asset setup was not fully completed. No advertising spend or actual leads are claimed.
 
-**Note:** These are potential content gaps based on the available competitor examples and GrowthSphere's existing content. A complete content inventory would be required to validate every gap.
+## Project 6 – Meta Ads Campaign Setup & Planning
 
-### 12.5 Competitor Social Media Analysis
+**Status: Two Campaign Drafts Prepared**
 
-**Status: Preliminary Analysis & Summary Completed**
+Used Meta Ads Manager to explore two campaign types.
 
-Reviewed the social media presence of five competitors across Instagram and LinkedIn.
+### Leads Generation Campaign
 
-Platforms reviewed:
+- Prepared a Leads campaign.
+- Selected India as the target location.
+- Explored audience targeting.
+- Created a sample Instant Lead Form.
+- Added name, email and phone fields.
+- Prepared promotional ad copy and CTA.
+- Reviewed the advertisement preview.
 
-- Instagram
-- LinkedIn
+### Website Traffic Campaign
 
-Analysis dimensions:
+- Prepared a Traffic campaign.
+- Explored audience and placement settings.
+- Added the GrowthSphere Digital website destination.
+- Prepared primary text, headline and description.
+- Added an advertisement creative and reviewed the preview.
 
-- Profile presence.
-- Publicly available follower information.
-- Posting activity observations.
-- Content types.
-- Campaigns and brand communication.
-- Social media strengths.
-- Improvement opportunities.
+**Proposed Budget:** ₹100 per day for each campaign.
 
-**Social Media Summary**
+**Note:** Both campaigns remained drafts and were not published. No actual leads, website traffic or advertising spend are claimed.
 
-| Competitor | Key Strength | Improvement Opportunity |
-|---|---|---|
-| Schbang | Strong brand presence and creative campaigns | Improve audience engagement |
-| WATConsult | Digital campaign expertise | Increase consistent social activity |
-| Kinnect | Creative storytelling and brand campaigns | Improve content consistency |
-| FoxyMoron | Innovative creative content | Increase educational content |
-| Social Beat | Marketing insights and industry updates | Improve short-form video engagement |
+## Project 7 – Email Marketing: Welcome Email Campaign
 
-**Note:** Some follower counts and engagement information were not independently verified. The findings are qualitative observations and should not be treated as a complete social media performance audit.
+**Status: Email Design and Preview Completed**
 
-### 12.6 Competitor SEO Analysis
+Created a welcome email campaign using Brevo.
 
-**Status: Skipped – Future Scope**
+### Work Completed
 
-Detailed competitor-level analysis of the following elements was not completed:
+- Selected and customized an email template.
+- Added GrowthSphere Digital branding.
+- Included SEO, Social Media Marketing and Website Development services.
+- Added promotional content and sample coupon code GROW15.
+- Added CTA buttons linking to the website.
+- Customized the email footer.
+- Reviewed the final email design and preview.
 
-- Title tags and meta descriptions.
-- H1 and H2 heading structures.
-- Detailed URL structure.
-- Backlink profiles.
-- Domain authority comparisons.
-- Advanced technical SEO checks.
+**Evidence:** GrowthSphere_Welcome_Email_Preview
 
-This module can be included in a future project enhancement.
+**Note:** Test email sending was pending account validation. Recipients were not added and the campaign was not published.
 
-### 12.7 Final Competitor Analysis Report
+## Project 8 – AI-Based Competitor Ad Creative Recreation & Analysis
 
-**Status: Completed**
+**Status: Practical Creative Research and Recreation Work Completed**
 
-Prepared a consolidated report covering:
+Worked on understanding competitor advertising creatives and developing AI-assisted creative alternatives for portfolio practice.
 
-- Project overview and objectives.
-- Competitor selection.
-- Website audit findings.
-- Keyword opportunities.
-- Content gap opportunities.
-- Social media observations.
-- Competitor strengths.
-- Growth opportunities.
-- Strategic recommendations for GrowthSphere Digital.
+### Work Focus
 
-**Recommendations for GrowthSphere Digital**
+- Studied competitor advertising concepts.
+- Analysed creative messaging and visual presentation.
+- Explored AI-assisted creative development.
+- Prepared alternative advertising creative concepts.
+- Reviewed creative presentation and marketing communication.
 
-- Publish GEO and AEO educational blogs.
-- Improve SEO-focused website content.
-- Create consistent social media content.
-- Publish case studies and campaign breakdowns.
-- Develop email marketing resources.
-- Track competitor activities regularly.
+The project demonstrates how AI tools can support creative research and advertising content development.
+
+## Project 9 – Event Marketing & Management
+
+**Status: Event Planning and Promotional Materials Completed**
+
+Planned an online webinar for GrowthSphere Digital.
+
+**Event:** Digital Growth Masterclass – Grow Your Business Online  
+**Format:** Online Webinar  
+**Duration:** 60 Minutes  
+**Language:** English
+
+### Work Completed
+
+- Defined event objectives and target audience.
+- Prepared the webinar agenda.
+- Planned a registration landing page concept.
+- Created a seven-day social media promotion calendar.
+- Prepared promotional creative concepts, captions and CTAs.
+- Drafted event invitation and reminder emails.
+- Prepared a post-event thank-you email.
+- Created an illustrative event performance dashboard.
+
+### Email Materials
+
+- Event Invitation Email
+- One-Day Reminder Email
+- Last-Minute Reminder Email
+- Event Starting Soon Reminder Email
+- Post-Event Thank-You Email
+
+**Note:** The webinar was planned but not conducted. Email drafts were not sent. Dashboard figures are illustrative, not actual event results.
 
 ---
 
-## 13. AI Search Discovery & Visibility Testing
-
-**Status: Initial Discovery Tests Completed**
-
-Tested the discovery of GrowthSphere Digital through AI-powered search experiences.
-
-### ChatGPT Search
-
-- Tested the brand and founder search query: "GrowthSphere Digital Karan Madav".
-- ChatGPT Search returned the GrowthSphere Digital website as a direct result.
-- Recorded the result as evidence of initial website discovery.
-
-### Perplexity Search
-
-- Tested the GrowthSphere Digital brand and founder search query.
-- Perplexity returned information about the project, its website, founder association, and digital marketing focus.
-- Reviewed the generated response and its references.
-- Identified potential brand-name ambiguity with other businesses using similar names.
-
-### Discovery Testing Notes
-
-These tests demonstrate initial discovery through AI search platforms. They do not establish guaranteed rankings, continuous visibility, website traffic, citations, or business authority.
-
----
-
-## 14. Project Documentation & Evidence
-
-Screenshots and supporting files were collected to document project activities.
-
-### Evidence Includes
-
-- GrowthSphere Digital website screenshots.
-- Google Trends research screenshots.
-- SEMrush keyword research screenshots.
-- Search intent analysis sheet.
-- Keyword analysis dashboard screenshots.
-- E-E-A-T strategy documentation.
-- GEO, AEO, and LLMO strategy documentation.
-- Social media content calendar.
-- Four-FAQ Word document.
-- Google Rich Results Test screenshots.
-- Schema.org Validator screenshots.
-- Google Search Console evidence.
-- PageSpeed Insights mobile and desktop screenshots.
-- Competitor selection and benchmarking sheets.
-- Competitor website audit observations.
-- Keyword and content gap analysis.
-- Competitor social media analysis.
-- Final competitor analysis report.
-- robots.txt, sitemap.xml, and llms.txt implementation evidence.
-- ChatGPT Search and Perplexity discovery screenshots.
-- Published Medium article.
-
----
-
-## 15. Tools & Technologies
+# Part 3: Tools & Technologies
 
 | Category | Tools |
 |---|---|
 | Website Development | HTML, CSS, JavaScript |
 | Website Deployment | Cloudflare Workers |
-| Repository & Version Control | GitHub |
+| Repository | GitHub |
 | SEO Research | Google Trends, SEMrush |
-| Search Performance & Indexing | Google Search Console |
+| Search Measurement | Google Search Console |
 | Website Analytics | Google Analytics 4 |
-| Website Performance | Google PageSpeed Insights |
+| Performance Testing | Google PageSpeed Insights |
 | SEO Validation | Google Rich Results Test, Schema.org Validator |
-| Competitor Research | Competitor Websites, SEMrush, Google Search |
-| Data Analysis | Excel, Google Sheets |
-| Documentation | Microsoft Word |
-| AI Assistance | ChatGPT, Gemini |
-| Content Planning | Google Sheets, AI-assisted content research |
+| Social Media | Instagram, Facebook, LinkedIn, Meta Business Suite |
+| Paid Advertising | Google Ads, Meta Ads Manager |
+| Email Marketing | Brevo |
+| Research & Reporting | Google Search, Excel, Google Sheets, Microsoft Word |
+| AI Tools | ChatGPT, Gemini |
 | AI Search Discovery | ChatGPT Search, Perplexity |
 
 ---
 
-## 16. Skills Demonstrated
+# Part 4: Skills Demonstrated
 
-- Website Development & Deployment.
-- Technical SEO Fundamentals.
-- Keyword Research.
-- Keyword Difficulty Analysis.
-- Search Intent Analysis.
-- Keyword Mapping.
-- Competitor Analysis.
-- Competitor Website Auditing.
-- Content Gap Analysis.
-- Social Media Analysis.
-- SEO Content Strategy.
-- E-E-A-T Strategy.
-- GEO, AEO & LLMO.
-- Schema Markup & Validation.
-- Google Search Console.
-- Google Analytics 4 Fundamentals.
-- Website Performance Analysis.
-- PageSpeed Insights.
-- Social Media Content Planning.
-- Content Drafting.
-- Keyword Data Analysis.
-- Dashboard Preparation.
-- AI Search Discovery Testing.
-- Research & Documentation.
-- Marketing Strategy & Reporting.
+- Digital Marketing Fundamentals
+- Website Development & Deployment
+- Search Engine Optimization
+- Keyword Research & Search Intent
+- Competitor Research & Analysis
+- Content Writing & SEO Auditing
+- Social Media Management
+- Social Media Content Planning
+- Google Ads Campaign Setup
+- Meta Ads Campaign Setup
+- Lead Generation Planning
+- Email Marketing
+- Marketing Copywriting
+- Advertising Hook Research
+- AI-Assisted Creative Development
+- Event Marketing & Management
+- Technical SEO & Schema Markup
+- E-E-A-T, GEO, AEO & LLMO Strategy
+- Website Performance Analysis
+- Google Search Console & GA4 Fundamentals
+- Dashboard Preparation
+- Research Documentation & Reporting
 
 ---
 
-## 17. Overall Project Status
+# Part 5: Project Transparency & Status
 
-| Project Component | Status |
-|---|---|
-| Website Development & Deployment | Completed |
-| Selected Technical SEO Implementation | Completed |
-| Organization Schema | Implemented & Validated |
-| WebSite Schema | Implemented & Validated |
-| WebPage Schema | Implemented & Validated |
-| Person Schema | Implemented & Validated |
-| FAQPage Schema | Implemented & Validated |
-| robots.txt | Implemented & Live |
-| sitemap.xml | Implemented & Live |
-| llms.txt | Implemented & Live |
-| Google Rich Results Test | Tested |
-| Schema.org Validation | Tested |
-| Google Trends Research | Completed |
-| SEMrush Keyword Research | Completed for Selected Keywords |
-| Search Intent Analysis | Completed for 4 Keywords |
-| Keyword Analysis Dashboard | Prepared |
-| Google Search Console Review | Performed |
-| GA4 Measurement Exploration | Performed |
-| PageSpeed Insights Benchmarking | Completed for Selected Competitors |
-| E-E-A-T Strategy | Draft Completed |
-| GEO Strategy | Draft Completed |
-| AEO Strategy | Draft Completed |
-| LLMO Strategy | Draft Completed |
-| Four-FAQ Documentation | Draft Completed |
-| Medium Blog Article | Published |
-| Social Media Content Calendar | Completed |
-| Social Media Content Drafts | Prepared, Not Published |
-| Competitor Selection | Completed |
-| Competitor Website Audit | Completed |
-| Competitor Keyword Gap Analysis | Preliminary |
-| Competitor Content Gap Analysis | Preliminary |
-| Competitor Social Media Analysis | Preliminary |
-| Final Competitor Analysis Report | Completed |
-| ChatGPT Search Discovery Test | Completed |
-| Perplexity Search Discovery Test | Completed |
+This portfolio includes practical exercises, research, strategies, draft campaigns and implemented website work.
+
+- The GrowthSphere Digital website is developed and deployed.
+- Selected technical SEO resources and schema markup are implemented.
+- The Medium article is published.
+- Social media calendars and sample posts are prepared but not published.
+- Google Ads and Meta Ads campaigns are drafts, not live campaigns.
+- The welcome email is designed and previewed but not sent.
+- The webinar is planned but not conducted.
+- Sample dashboards and performance figures are illustrative.
+- Competitor research findings are based on available public information and the stated research limitations.
+
+Each activity is presented according to its actual completion status.
 
 ---
 
-## 18. Project Links
+# Part 6: ## WordPress Website Development
+
+Planned activities:
+
+- Set up a WordPress website.
+- Explore themes and page builders.
+- Create professional website pages.
+- Develop responsive layouts.
+- Configure essential plugins.
+- Apply basic on-page SEO.
+- Test website functionality and performance.
+
+---
+
+# Project Links
 
 **Live Website:**  
 https://sparkling-hall-64c0.karanmadav123.workers.dev/
@@ -694,24 +421,22 @@ https://sparkling-hall-64c0.karanmadav123.workers.dev/
 https://github.com/karanmadav/GrowthSphere-Digital-Marketing-Portfolio
 
 **Published Medium Article:**  
-[7 Practical Digital Marketing Strategies for Small Businesses](https://medium.com/@karanmadav123/7-practical-digital-marketing-strategies-for-small-businesses-c71d8956f57b)
+https://medium.com/@karanmadav123/7-practical-digital-marketing-strategies-for-small-businesses-c71d8956f57b
 
 **Technical SEO Resources:**
 
-- [robots.txt](https://sparkling-hall-64c0.karanmadav123.workers.dev/robots.txt)
-- [sitemap.xml](https://sparkling-hall-64c0.karanmadav123.workers.dev/sitemap.xml)
-- [llms.txt](https://sparkling-hall-64c0.karanmadav123.workers.dev/llms.txt)
+- robots.txt: https://sparkling-hall-64c0.karanmadav123.workers.dev/robots.txt
+- sitemap.xml: https://sparkling-hall-64c0.karanmadav123.workers.dev/sitemap.xml
+- llms.txt: https://sparkling-hall-64c0.karanmadav123.workers.dev/llms.txt
 
 ---
 
-## 19. About This Project
+# About
 
-GrowthSphere Digital is a self-initiated practical portfolio project designed to demonstrate the application of digital marketing, content development, SEO, competitor research, AI search optimization, and analytical skills through a combination of website development, research, strategy preparation, performance evaluation, and documented evidence.
+GrowthSphere Digital is a self-initiated portfolio project created by Karan Madav to demonstrate practical knowledge of end-to-end digital marketing.
 
-The project reflects a practical approach to digital marketing, from building and deploying a website and researching keywords to evaluating competitors, identifying content opportunities, planning social media activities, publishing SEO-focused content, and preparing actionable marketing recommendations.
+It brings together website development, SEO, content marketing, social media, paid advertising, email marketing, competitor research, AI-assisted marketing and event management.
 
-It also explores how technical SEO, structured data, clear brand information, and supporting website resources can contribute to website discovery across traditional and AI-powered search experiences.
+The portfolio focuses on practical execution, research, planning, analysis and documentation, with supporting screenshots and project evidence.
 
-Research, strategy, implementation, preliminary analysis, and documentation are presented with their respective completion statuses to maintain transparency.
-
-The project is an ongoing portfolio initiative, with further opportunities to expand into WordPress development, advanced SEO benchmarking, marketing analytics, and campaign implementation.
+**For more details, please explore the project folders and supporting evidence files available in this repository.**
